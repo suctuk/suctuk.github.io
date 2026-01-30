@@ -3,10 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Your Portfolio</title>
+    <title>Project Library - Sena's Portfolio</title>
   
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-  
   
     <link rel="stylesheet" href="../css/style.css" />
     <link rel="stylesheet" href="../css/button.css" />
@@ -14,18 +13,121 @@
     <link rel="stylesheet" href="../css/elements.css" />
   
     <script src="../js/scrollDown.js"></script>
-  
-  
+    <style>
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            padding: 2rem 0;
+        }
+        .project-thumbnail {
+            width: 100%;
+            height: 200px;
+            background-color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            color: #64748b;
+            font-size: 0.875rem;
+            object-fit: cover;
+        }
+    </style>
 </head>
 <body>
-    <section id="home" class="hero">
-        <h1>This page is under construction!</h1>
-        <!-- <br>
-        <div class="scroll-downs" onclick="scrollToContent()">
-          <div class="mousey">
-            <div class="scroller"></div>
-          </div>
-        </div> -->
-      </section>
+    <nav class="nav">
+        <a href="../index.html#home" class="nav-item">Home</a>
+        <a href="../index.html#about" class="nav-item">About</a>
+        <a href="../index.html#projects" class="nav-item">Projects</a>
+        <a href="../index.html#contact" class="nav-item">Contact</a>
+    </nav>
+
+    <section class="hero" style="min-height: 40vh; padding-top: 8rem;">
+        <h1>Project Library</h1>
+        <p>A collection of my work, experiments, and creative projects.</p>
+    </section>
+
+    <main id="main-content">
+        <div class="container">
+            <div class="project-grid">
+                <!-- CultOf8 -->
+                <div class="project-card">
+                    <div class="project-thumbnail">
+                        <span>[ CultOf8 Snapshot ]</span>
+                    </div>
+                    <h3>CultOf8 Website</h3>
+                    <p>Developed a local creative collective's e-commerce site</p>
+                    <a href="cultof8.html">
+                        <button class="button-89 button-light">Explore Project</button>
+                    </a>
+                </div>
+
+                <!-- Modular Furniture -->
+                <div class="project-card">
+                    <div class="project-thumbnail">
+                        <span>[ Modular Furniture Snapshot ]</span>
+                    </div>
+                    <h3>Modular Furniture</h3>
+                    <p>Handcrafted wood stools/coffee tables/bookshelf</p>
+                    <a href="modular.html">
+                        <button class="button-89 button-light">Explore Project</button>
+                    </a>
+                </div>
+
+                <!-- Annoying Phone Input -->
+                <div class="project-card">
+                    <div class="project-thumbnail">
+                        <span>[ Annoying Phone Snapshot ]</span>
+                    </div>
+                    <h3>Annoying Phone Input</h3>
+                    <p>A JavaScript project with CSS funkiness.</p>
+                    <a href="annoyingPhone.html">
+                        <button class="button-89 button-light">Explore Project</button>
+                    </a>
+                </div>
+
+                <!-- RX Remedy -->
+                <div class="project-card">
+                    <div class="project-thumbnail">
+                        <span>[ RX Remedy Snapshot ]</span>
+                    </div>
+                    <h3>RX Remedy</h3>
+                    <p>Automatic Pill Dispenser revolutionizing medication adherence.</p>
+                    <a href="RXRemedy/index.html">
+                        <button class="button-89 button-light">Explore Project</button>
+                    </a>
+                </div>
+
+                <!-- aptSkdis -->
+                <div class="project-card">
+                    <div class="project-thumbnail">
+                        <span>[ aptSkdis Snapshot ]</span>
+                    </div>
+                    <h3>aptSkdis</h3>
+                    <p>A placeholder for the aptSkdis project description.</p>
+                    <a href="aptSkdis.html">
+                        <button class="button-89 button-light">Explore Project</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="container">
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="social-links">
+                    <a href="https://www.facebook.com/sena.uctuk/" class="social-btn facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/suctuk/" class="social-btn instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/suçtuk" class="social-btn linkedin" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/suctuk" class="social-btn github" target="_blank"><i class="fab fa-github"></i></a>
+                </div>
+                <div class="footer-text">
+                    <p>&copy; 2025 Sena Uçtuk. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
 </body>
 </html>
