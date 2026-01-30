@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="/css/button.css" />
   <link rel="stylesheet" href="/css/footer.css" />
   <link rel="stylesheet" href="/css/elements.css" />
+  <link rel="stylesheet" href="/css/carousel.css" />
 
   <script src="/js/scrollDown.js"></script>
   <script src="/js/cursor.js"></script>
@@ -118,27 +119,57 @@
       <section id="main-content">
         <section id="projects">
           <h2>Featured Projects</h2>
-          <div class="projects">
-            <div class="project-card">
+          <div class="carousel-container">
+            <!-- Slide 1: CultOf8 -->
+            <div class="carousel-slide active">
+              <div class="carousel-image-placeholder">[ CultOf8 Snapshot ]</div>
               <h3>CultOf8 Website</h3>
               <p>Developed a local creative collective's e-commerce site</p>
-              <br>
               <a href="ProjectsPages/cultof8.html">
-                <button class="button-89 button-light" role="button">Explore now!</button> </a>
+                <button class="button-89 button-light">Explore Now</button>
+              </a>
             </div>
-            <div class="project-card">
+
+            <!-- Slide 2: Modular Furniture -->
+            <div class="carousel-slide">
+              <div class="carousel-image-placeholder">[ Modular Furniture Snapshot ]</div>
               <h3>Modular Furniture</h3>
               <p>Handcrafted wood stools/coffee tables/bookshelf</p>
-              <br>
               <a href="ProjectsPages/modular.html">
-                <button class="button-89 button-light" role="button">Press it if you want</button> </a>
+                <button class="button-89 button-light">Learn More</button>
+              </a>
             </div>
-            <div class="project-card glow-on-hover">
+
+            <!-- Slide 3: Annoying Phone Input -->
+            <div class="carousel-slide">
+              <div class="carousel-image-placeholder">[ Annoying Phone Snapshot ]</div>
               <h3>Annoying Phone Input</h3>
               <p>A JavaScript project with CSS funkiness.</p>
-              <br>
               <a href="ProjectsPages/annoyingPhone.html">
-                <button class="button-89 button-light" role="button">Check it out!</button> </a>
+                <button class="button-89 button-light">Check It Out</button>
+              </a>
+            </div>
+
+            <!-- Slide 4: RX Remedy -->
+            <div class="carousel-slide">
+              <div class="carousel-image-placeholder">[ RX Remedy Snapshot ]</div>
+              <h3>RX Remedy</h3>
+              <p>Automatic Pill Dispenser revolutionizing medication adherence.</p>
+              <a href="ProjectsPages/RXRemedy/index.html">
+                <button class="button-89 button-light">View Details</button>
+              </a>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button class="carousel-btn prev">&#10094;</button>
+            <button class="carousel-btn next">&#10095;</button>
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+              <span class="indicator active"></span>
+              <span class="indicator"></span>
+              <span class="indicator"></span>
+              <span class="indicator"></span>
             </div>
           </div>
         </section>
@@ -204,6 +235,7 @@
       </div>
     </footer>
   </div>
+  <script src="/js/carousel.js"></script>
 </body>
 
 </html>
